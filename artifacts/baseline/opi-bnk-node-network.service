@@ -1,0 +1,15 @@
+[Unit]
+Description=OPI BNK node network with forwarding guard
+Requires=libvirtd.service
+After=libvirtd.service
+
+[Service]
+Type=oneshot
+RemainAfterExit=yes
+ExecStartPre=/usr/sbin/nft --check --file /etc/opi-bnk/node-guard.nft
+ExecStartPre=/usr/sbin/nft --file /etc/opi-bnk/node-guard.nft
+ExecStartPre=/usr/sbin/sysctl -w net.ipv4.ip_forward=1
+ExecStart=/usr/bin/virsh --connect qemu:///system net-start opi-bnk-node
+
+[Install]
+WantedBy=multi-user.target

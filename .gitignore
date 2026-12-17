@@ -1,0 +1,16 @@
+private/
+/artifacts/f5/artifacts/
+/artifacts/f5/flo/
+*.private.yaml
+*.private.json
+__pycache__/
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.pfx
+*.kubeconfig
+/.kube/
+admin.conf
+kubeconfig

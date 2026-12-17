@@ -1,0 +1,1 @@
+/srv/nfs/opi-bnk 10.203.0.10(rw,sync,no_subtree_check,no_root_squash) 10.203.0.11(rw,sync,no_subtree_check,no_root_squash) 172.22.222.3(rw,sync,no_subtree_check,no_root_squash)

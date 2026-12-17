@@ -1,0 +1,9 @@
+apiVersion: gateway.k8s.f5.com/v1alpha1
+kind: GatewaySettings
+metadata: {name: opi-bnk-http, namespace: opi-bnk-test}
+spec:
+  ingressConfig:
+    defaultListenerNetwork:
+      ipamRefs: [{name: external-vip}]
+      networkRefs: [{name: external}]
+      sourceNATConfig: {type: Automap}

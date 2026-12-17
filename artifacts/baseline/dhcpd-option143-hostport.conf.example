@@ -1,0 +1,12 @@
+# Historical ISC DHCP 4.x profile, not a complete server configuration.
+# Confirm the selected client accepts one raw host:port string before use.
+# Keep only one definition for code 143 in the complete configuration.
+option sztp-redirect-urls code 143 = text;
+
+# Replace all placeholders and verify the actual DHCP client identity.
+# The fixed address must not overlap the dynamic pool or another allocation.
+host bf3-blueprint {
+    hardware ethernet <BF3_OOB_MAC>;
+    fixed-address <RESERVED_BF3_IPV4>;
+    option sztp-redirect-urls "<BOOTSTRAP_HOST>:<PORT>";
+}

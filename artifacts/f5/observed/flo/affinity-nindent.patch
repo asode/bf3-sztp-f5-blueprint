@@ -1,0 +1,11 @@
+--- original/templates/deployment.yaml
++++ patched/templates/deployment.yaml
+@@ -47,7 +47,7 @@
+       {{- else }}
+         {{- with .Values.affinity }}
+       affinity:
+-          {{- toYaml . | indent 8 }}
++          {{- toYaml . | nindent 8 }}
+         {{- end }}
+         {{- with .Values.tolerations }}
+       tolerations:

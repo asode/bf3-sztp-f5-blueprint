@@ -1,0 +1,5 @@
+crds:
+  enabled: true
+global:
+  nodeSelector:
+    kubernetes.io/hostname: k8s-worker1

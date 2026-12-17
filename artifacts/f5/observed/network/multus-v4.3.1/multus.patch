@@ -1,0 +1,30 @@
+--- multus.original.yaml
++++ multus.yaml
+@@ -164,15 +164,15 @@
+       serviceAccountName: multus
+       containers:
+         - name: kube-multus
+-          image: ghcr.io/k8snetworkplumbingwg/multus-cni:snapshot-thick
++          image: ghcr.io/k8snetworkplumbingwg/multus-cni:v4.3.1-thick@sha256:a357a79359b80ddd5f4699117946cacf3b54f5baecf7944535594863e875fc25
+           command: [ "/usr/src/multus-cni/bin/multus-daemon" ]
+           resources:
+             requests:
+               cpu: "100m"
+-              memory: "50Mi"
++              memory: "256Mi"
+             limits:
+               cpu: "100m"
+-              memory: "50Mi"
++              memory: "256Mi"
+           securityContext:
+             privileged: true
+           terminationMessagePolicy: FallbackToLogsOnError
+@@ -211,7 +211,7 @@
+                   fieldPath: spec.nodeName
+       initContainers:
+         - name: install-multus-binary
+-          image: ghcr.io/k8snetworkplumbingwg/multus-cni:snapshot-thick
++          image: ghcr.io/k8snetworkplumbingwg/multus-cni:v4.3.1-thick@sha256:a357a79359b80ddd5f4699117946cacf3b54f5baecf7944535594863e875fc25
+           command:
+             - "/usr/src/multus-cni/bin/install_multus"
+             - "-d"

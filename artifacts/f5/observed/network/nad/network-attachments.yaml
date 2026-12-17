@@ -1,0 +1,19 @@
+apiVersion: k8s.cni.cncf.io/v1
+kind: NetworkAttachmentDefinition
+metadata:
+  name: sf-external
+  namespace: f5-bnk-instance
+  annotations:
+    k8s.v1.cni.cncf.io/resourceName: nvidia.com/bf3_p0_sf
+spec:
+  config: '{"cniVersion":"0.3.1","type":"sf","name":"sf-external"}'
+---
+apiVersion: k8s.cni.cncf.io/v1
+kind: NetworkAttachmentDefinition
+metadata:
+  name: sf-internal
+  namespace: f5-bnk-instance
+  annotations:
+    k8s.v1.cni.cncf.io/resourceName: nvidia.com/bf3_p1_sf
+spec:
+  config: '{"cniVersion":"0.3.1","type":"sf","name":"sf-internal"}'

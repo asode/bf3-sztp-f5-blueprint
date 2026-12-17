@@ -1,0 +1,12 @@
+kubeletDir: /var/lib/kubelet
+controller:
+  nodeSelector:
+    kubernetes.io/hostname: k8s-worker1
+  enableSnapshotter: false
+node:
+  tolerations:
+    - operator: Exists
+externalSnapshotter:
+  enabled: false
+  customResourceDefinitions:
+    enabled: false

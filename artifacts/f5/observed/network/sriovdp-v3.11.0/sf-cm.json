@@ -1,0 +1,11 @@
+{
+  "apiVersion": "v1",
+  "kind": "ConfigMap",
+  "metadata": {
+    "name": "sriovdp-config",
+    "namespace": "kube-system"
+  },
+  "data": {
+    "config.json": "{\n  \"resourceList\": [\n    {\n      \"resourceName\": \"bf3_p0_sf\",\n      \"resourcePrefix\": \"nvidia.com\",\n      \"deviceType\": \"auxNetDevice\",\n      \"selectors\": [\n        {\n          \"rootDevices\": [\n            \"0000:03:00.0#1\"\n          ],\n          \"auxTypes\": [\n            \"sf\"\n          ]\n        }\n      ]\n    },\n    {\n      \"resourceName\": \"bf3_p1_sf\",\n      \"resourcePrefix\": \"nvidia.com\",\n      \"deviceType\": \"auxNetDevice\",\n      \"selectors\": [\n        {\n          \"rootDevices\": [\n            \"0000:03:00.1#1\"\n          ],\n          \"auxTypes\": [\n            \"sf\"\n          ]\n        }\n      ]\n    }\n  ]\n}\n"
+  }
+}

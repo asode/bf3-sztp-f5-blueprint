@@ -1,0 +1,15 @@
+network:
+  version: 2
+  ethernets:
+    enp7s0:
+      match:
+        macaddress: "<ACTUAL_NODE_NIC_MAC>"
+      dhcp4: false
+      dhcp6: false
+      accept-ra: false
+      link-local: []
+      optional: true
+      addresses: [10.203.0.10/24]
+      routes:
+        - to: 172.22.222.3/32
+          via: 10.203.0.1

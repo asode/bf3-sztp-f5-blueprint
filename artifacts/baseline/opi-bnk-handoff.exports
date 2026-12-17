@@ -1,0 +1,1 @@
+/srv/nfs/opi-bnk-handoff 172.22.222.3(rw,sync,no_subtree_check,all_squash,anonuid=65534,anongid=65534) 10.203.0.10(ro,sync,no_subtree_check,all_squash,anonuid=65534,anongid=65534)

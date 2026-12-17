@@ -1,0 +1,8 @@
+<network>
+  <name>opi-bnk-node</name>
+  <forward mode='route' dev='eno12399np0'/>
+  <bridge name='virbr-bnk' stp='on' delay='0'/>
+  <mtu size='1500'/>
+  <dns enable='no'/>
+  <ip address='10.203.0.1' prefix='24'/>
+</network>

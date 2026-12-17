@@ -1,0 +1,20 @@
+apiVersion: gateway.k8s.f5.com/v1alpha1
+kind: Infra
+metadata: {name: opi-bnk, namespace: f5-bnk-instance}
+spec:
+  ipams:
+  - name: external-self
+    ipPools: [{rangeStart: 172.16.3.3, rangeEnd: 172.16.3.3}]
+  - name: external-vip
+    ipPools: [{rangeStart: 172.16.3.2, rangeEnd: 172.16.3.2}]
+  networkAttachments:
+  - name: external-sf
+    networkAttachmentDefinitions: [{name: sf-external}]
+  networks:
+  - name: external
+    type: vlan
+    vlan:
+      tag: 0
+      mtu: 1500
+      networkAttachmentRef: {name: external-sf}
+      ipamRefs: [{name: external-self}]

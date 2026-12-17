@@ -1,0 +1,182 @@
+[
+  {
+    "path": "artifacts/f5/observed/network/nfs-csi-v4.13.4/storageclass.yaml",
+    "sha256": "e882e94804bfb1309afbe8da3c2dc0b98dbba4041a5eebb7df781ce469cec4e4",
+    "origin": "October 2026 lab reference configuration"
+  },
+  {
+    "path": "artifacts/f5/observed/network/nfs-csi-v4.13.4/values.yaml",
+    "sha256": "f9de5f4bf96c6fb0478b6ba894c253659ffd91bd4c2b12f53c3b1c20edbec98b",
+    "origin": "October 2026 lab reference configuration"
+  },
+  {
+    "path": "artifacts/f5/observed/network/multus-v4.3.1/multus.yaml",
+    "sha256": "9535e334bab645568653535708df47a25034e4af394405e1993b5c5e69a6065a",
+    "origin": "October 2026 lab reference configuration"
+  },
+  {
+    "path": "artifacts/f5/observed/network/multus-v4.3.1/multus.patch",
+    "sha256": "cdcaeb45a81e4fedf04de3239c81dba136caf093c7c4f6eff9232fef38381078",
+    "origin": "October 2026 lab reference configuration"
+  },
+  {
+    "path": "artifacts/f5/observed/network/calico-v3.32.2/apiserver.yaml",
+    "sha256": "b77b52908dc08746fc064ec0b3c3bfb84ec2685a17e5a3a8f726da48ca001808",
+    "origin": "October 2026 lab reference configuration"
+  },
+  {
+    "path": "artifacts/f5/observed/network/calico-v3.32.2/installation.yaml",
+    "sha256": "2bb788a9414428d922d8a031d459f4ba9bde17ffa228a8e41f60b0e9fda4f700",
+    "origin": "October 2026 lab reference configuration"
+  },
+  {
+    "path": "artifacts/f5/observed/network/sriovdp-v3.11.0/sriovdp.yaml",
+    "sha256": "a9a2cf3379e98219118de77a8bb92f86ec300c79d0d9bdbc3a80717eead2311d",
+    "origin": "October 2026 lab reference configuration"
+  },
+  {
+    "path": "artifacts/f5/observed/network/sriovdp-v3.11.0/sriovdp.patch",
+    "sha256": "6a08d9a279b1a6221ac5cab98f8f0d51d8aca70ed08dac90bfeba503ebc3622b",
+    "origin": "October 2026 lab reference configuration"
+  },
+  {
+    "path": "artifacts/f5/observed/network/sriovdp-v3.11.0/sf-cm.json",
+    "sha256": "4cac7cf13641d9bebe496f27062577ada6beccee067263e88336c2261a6ad087",
+    "origin": "October 2026 lab reference configuration"
+  },
+  {
+    "path": "artifacts/f5/observed/network/nad/network-attachments.yaml",
+    "sha256": "14c4651ad6f3ba3825c228774fcfe140ea173396b3515a8d64bd2823d00b5718",
+    "origin": "October 2026 lab reference configuration"
+  },
+  {
+    "path": "artifacts/f5/observed/cert-manager/f5-cne-cluster-issuer.yaml",
+    "sha256": "8ca65bb10117d608c10614453d379738a5f01dad36c13a04a8c1e6079ef39e54",
+    "origin": "October 2026 lab reference configuration"
+  },
+  {
+    "path": "artifacts/f5/observed/cert-manager/values.yaml",
+    "sha256": "2ce1d91e1fe440655e8a8290f2426032af5ea40d4215a57e497fcc291fde91f3",
+    "origin": "October 2026 lab reference configuration"
+  },
+  {
+    "path": "artifacts/f5/observed/flo/otel-certs.yaml",
+    "sha256": "e313d5667bc5564e4fa4c244e84a0b251b7e9ef30f2aa679e7975fad4f4f4a46",
+    "origin": "October 2026 lab reference configuration"
+  },
+  {
+    "path": "artifacts/f5/observed/flo/affinity-nindent.patch",
+    "sha256": "0fc6a4f6255334ea47692680e747b01e38c054fa331e66e54c28ef7c3f886251",
+    "origin": "October 2026 lab reference configuration"
+  },
+  {
+    "path": "artifacts/f5/observed/flo/values.yaml",
+    "sha256": "191a0eefd93ac486b6d315cde76d87562c958b5cb3f79263cf679b89ba5c56d5",
+    "origin": "October 2026 lab reference configuration"
+  },
+  {
+    "path": "artifacts/f5/observed/flo/otel-secrets.yaml",
+    "sha256": "2bdfc2778b8020689957b564c1d1d9ebca451cb42e95b57be19807732781f209",
+    "origin": "October 2026 lab reference configuration"
+  },
+  {
+    "path": "artifacts/f5/inputs/bnk-agnhost/deployment.yaml",
+    "sha256": "e301a754cc1b0efad6e345845d88af013e34f7988a4d241596144675516fbde2",
+    "origin": "October 2026 lab reference configuration"
+  },
+  {
+    "path": "artifacts/f5/inputs/bnk-agnhost/service.yaml",
+    "sha256": "c636dbc0ea518335cee28adf9929c72c7ba7d9288f3c4f90d28ccd8d626c8bdf",
+    "origin": "October 2026 lab reference configuration"
+  },
+  {
+    "path": "artifacts/f5/inputs/bnk-gateway/gatewayclass.yaml",
+    "sha256": "c07a53ced8a48de76d5efd76cb1ed682ba8a00527d6379c862ad380443240211",
+    "origin": "October 2026 lab reference configuration"
+  },
+  {
+    "path": "artifacts/f5/inputs/bnk-gateway/infra-external.draft.yaml",
+    "sha256": "9d7448607f637f4530a196d6f122a5ab3dc52ca2a00dd6bbce5e88bd3e51f246",
+    "origin": "October 2026 lab reference configuration"
+  },
+  {
+    "path": "artifacts/f5/inputs/bnk-gateway/gateway-http.draft.yaml",
+    "sha256": "7ea8b01367b28723c6c18f55f40394e11de988912869fb8bfbca609deb7da93a",
+    "origin": "October 2026 lab reference configuration"
+  },
+  {
+    "path": "artifacts/f5/inputs/bnk-gateway/gatewaysettings.draft.yaml",
+    "sha256": "c338bdc5eb89c3a4d9cb5b2b80d923e24075b550301370230f35f40496640506",
+    "origin": "October 2026 lab reference configuration"
+  },
+  {
+    "path": "artifacts/f5/inputs/bnk-gateway/httproute-agnhost.draft.yaml",
+    "sha256": "3e4e0f68c05b6bba834ee93d5b616d5a314d405562d5dbbf8ca309d9796d969b",
+    "origin": "October 2026 lab reference configuration"
+  },
+  {
+    "path": "artifacts/f5/proposed/cne-instance.yaml",
+    "sha256": "ff78a8b2f74883b78f1eea6aadd7b49e31d2120d39d7755f8f3e20843472dc5b",
+    "origin": "October 2026 lab reference configuration"
+  },
+  {
+    "path": "artifacts/baseline/calico-downloads.sha256",
+    "sha256": "c2502fe71016156fabb908b6e689f9420c47420b3ab5bc06cb5b8fdedad1a989",
+    "origin": "Example baseline configuration adapted from October 2026 lab recipe"
+  },
+  {
+    "path": "artifacts/baseline/cp1-netplan.yaml.example",
+    "sha256": "892355e5a75ec4f46733919bc87ae556504cd67afd634e6e847787e357c047e7",
+    "origin": "Example baseline configuration adapted from October 2026 lab recipe"
+  },
+  {
+    "path": "artifacts/baseline/kubeadm-init.yaml",
+    "sha256": "3978930cdf1446263cf087b9fce3d21117780d7d2f252cab3b294c2075e21bb4",
+    "origin": "Example baseline configuration adapted from October 2026 lab recipe"
+  },
+  {
+    "path": "artifacts/baseline/node-guard.nft",
+    "sha256": "82aede6014e4c250aa20518956061d2f162aabc3eb342049dd7fa4d665aec5ad",
+    "origin": "2026-11-05.1 proposed baseline guard, adapted from October 2026 lab recipe with restricted NFS input, hardware validation pending"
+  },
+  {
+    "path": "artifacts/baseline/opi-bnk-handoff.exports",
+    "sha256": "88a26c0a164eb02888e06067e0946cdd8b6d867c6ee9f63f770581e053e73e79",
+    "origin": "Example baseline configuration adapted from October 2026 lab recipe"
+  },
+  {
+    "path": "artifacts/baseline/opi-bnk-node-network.service",
+    "sha256": "0fbb5f85f4ed376c6f5e37aa73c575ea84dec4ba5f4b24bf6fb2853662b4f886",
+    "origin": "Example baseline configuration adapted from October 2026 lab recipe"
+  },
+  {
+    "path": "artifacts/baseline/opi-bnk-node.xml",
+    "sha256": "4f851aefcb9ac5d8861c95de9d369790bb2a9cf9e8524fdd4a0bb6ce36b33cc6",
+    "origin": "Example baseline configuration adapted from October 2026 lab recipe"
+  },
+  {
+    "path": "artifacts/baseline/opi-bnk.exports",
+    "sha256": "5d9b1cff691681ee41a7f0da62160289105186af453c4d9103e5cc673012624f",
+    "origin": "Example baseline configuration adapted from October 2026 lab recipe"
+  },
+  {
+    "path": "artifacts/baseline/worker1-netplan.yaml.example",
+    "sha256": "397f3b90a5bb10f855064f4808d6b278c861c4a8dd73de128f68d8bb9a1d4d8d",
+    "origin": "Example baseline configuration adapted from October 2026 lab recipe"
+  },
+  {
+    "path": "artifacts/baseline/dhcpd-option143-hostport.conf.example",
+    "sha256": "4258f2a21312ed277c68e7db156e4e4ee18683a18965ce5def4c759bf31d3d68",
+    "origin": "ISC DHCP 4.x example adapted from the 5 October lab configuration, new client compatibility pending"
+  },
+  {
+    "path": "artifacts/baseline/management-network.xml",
+    "sha256": "2ecd9862627662e8e014eed7beb00bdcc864d6a10a1db9d362e77d784910dab0",
+    "origin": "2026-11-05.1 example libvirt NAT network, only for an absent allocated network, hardware validation pending"
+  },
+  {
+    "path": "artifacts/baseline/connectivity-test.yaml",
+    "sha256": "fce9087df3cda5928613da21ee7d8ebececf66b2d5e7a9be680ee5c72fd14ed9",
+    "origin": "2026-11-05.1 BASE-04 two-node probe resources using the existing pinned agnhost image, cluster execution pending"
+  }
+]

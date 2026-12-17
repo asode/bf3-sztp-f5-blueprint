@@ -1,0 +1,23 @@
+global:
+  certmgr:
+    enabled: true
+    external: true
+  imagePullSecrets:
+    - name: far-pull-secret
+containerPlatform: Generic
+dpf:
+  enabled: false
+image:
+  repository: repo.f5.com/images
+  name: f5-lifecycle-operator
+  tag: v2.30.0-0.5.2
+affinity:
+  nodeAffinity:
+    requiredDuringSchedulingIgnoredDuringExecution:
+      nodeSelectorTerms:
+        - matchExpressions:
+            - key: kubernetes.io/hostname
+              operator: In
+              values:
+                - k8s-worker1
+tolerations: []

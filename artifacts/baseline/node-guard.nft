@@ -1,0 +1,17 @@
+add table inet opi_bnk_guard
+flush table inet opi_bnk_guard
+  table inet opi_bnk_guard {
+    chain input {
+      type filter hook input priority -10; policy accept;
+      ip saddr { 10.203.0.10, 10.203.0.11, 172.22.222.3 } tcp dport 2049 counter accept
+      tcp dport 2049 counter drop
+    }
+    chain forward {
+      type filter hook forward priority -10; policy accept;
+      iifname "virbr-bnk" oifname "virbr-bnk" counter accept
+      iifname "virbr-bnk" oifname "eno12399np0" ip saddr { 10.203.0.10, 10.203.0.11 } ip daddr 172.22.222.3 counter accept
+      iifname "eno12399np0" oifname "virbr-bnk" ip saddr 172.22.222.3 ip daddr { 10.203.0.10, 10.203.0.11 } counter accept
+      iifname "virbr-bnk" counter drop
+      oifname "virbr-bnk" counter drop
+    }
+  }

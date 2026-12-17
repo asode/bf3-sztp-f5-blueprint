@@ -1,0 +1,69 @@
+apiVersion: k8s.f5.com/v1
+kind: CNEInstance
+metadata:
+  name: f5-bnk-instance
+  namespace: f5-bnk-instance
+spec:
+  product:
+    type: BNK
+    gatewayAPI: true
+  manifestVersion: "2.4.0"
+  deploymentSize: Small
+  wholeCluster: true
+  dpu:
+    enabled: true
+  registry:
+    uri: repo.f5.com
+    imagePullSecrets:
+      - name: far-pull-secret
+    imagePullPolicy: IfNotPresent
+  certificate:
+    clusterIssuer: f5-cne-internal-ca
+  storageClassName: nfs
+  networkAttachments:
+    - sf-external
+    - sf-internal
+  placement:
+    controlPlane:
+      nodeSelector:
+        kubernetes.io/hostname: k8s-worker1
+    observability:
+      nodeSelector:
+        kubernetes.io/hostname: k8s-worker1
+    sessionState:
+      nodeSelector:
+        kubernetes.io/hostname: k8s-worker1
+    dataPlane:
+      nodeSelector:
+        kubernetes.io/hostname: bf3
+      tolerations:
+        - key: dpu
+          operator: Equal
+          value: "true"
+          effect: NoSchedule
+  telemetry:
+    loggingSubsystem:
+      enabled: true
+    metricSubsystem:
+      enabled: true
+  dynamicRouting:
+    enabled: false
+  firewallACL:
+    enabled: false
+  pseudoCNI:
+    enabled: false
+  coreCollection:
+    enabled: false
+  advanced:
+    cneController:
+      env:
+        - name: USE_GATEWAY_SETTINGS
+          value: "true"
+    envDiscovery:
+      enabled: false
+      stopOnFail: true
+      runAfterSuccess: false
+    demoMode:
+      enabled: false
+    maintenanceMode:
+      enabled: false

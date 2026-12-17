@@ -1,0 +1,23 @@
+--- sriovdp.original.yaml
++++ sriovdp.yaml
+@@ -26,10 +26,19 @@
+         app: sriovdp
+     spec:
+       hostNetwork: true
++      nodeSelector:
++        kubernetes.io/hostname: bf3
++        kubernetes.io/os: linux
++        kubernetes.io/arch: arm64
++      tolerations:
++        - key: dpu
++          operator: Equal
++          value: "true"
++          effect: NoSchedule
+       serviceAccountName: sriov-device-plugin
+       containers:
+       - name: kube-sriovdp
+-        image: ghcr.io/k8snetworkplumbingwg/sriov-network-device-plugin:latest
++        image: ghcr.io/k8snetworkplumbingwg/sriov-network-device-plugin:v3.11.0@sha256:7c5901727d4500f103f038c178b41dc6450afa6f324306c1973495c9a7c4f5a5
+         imagePullPolicy: IfNotPresent
+         args:
+         - --log-dir=sriovdp
